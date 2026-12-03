@@ -1,1 +1,6 @@
-streamlit\npandas\npdfplumber\nopenpyxl\n
+
+streamlit
+pandas
+pdfplumber
+openpyxl
+
