@@ -1,0 +1,45 @@
+{
+  "courses": [
+    {
+      "name": "Banking, Finance Services & Insurance",
+      "code": "BFSI",
+      "aliases": [
+        "BFSI"
+      ],
+      "duration": 3,
+      "active": true
+    },
+    {
+      "name": "Travel, Tourism & Hospitality Management",
+      "code": "TTHM",
+      "aliases": [
+        "TTHM"
+      ],
+      "duration": 3,
+      "active": true
+    },
+    {
+      "name": "Medical Laboratory Technology",
+      "code": "MLT",
+      "aliases": [
+        "MLT"
+      ],
+      "duration": 3,
+      "active": true
+    },
+    {
+      "name": "Software Development",
+      "code": "SD",
+      "aliases": [
+        "SD"
+      ],
+      "duration": 3,
+      "active": true
+    }
+  ],
+  "academic_year_labels": [
+    "FY",
+    "SY",
+    "TY"
+  ]
+}
