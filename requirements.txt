@@ -1,0 +1,1 @@
+streamlit\npandas\npdfplumber\nopenpyxl\n
